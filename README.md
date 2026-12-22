@@ -1,0 +1,2 @@
+# SlobosAFKBOT
+BRU ITS JUST SlobosAFKBOT!
